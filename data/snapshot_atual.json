@@ -1,0 +1,632 @@
+{
+  "ultima_verificacao_utc": "2026-12-16T18:30:35Z",
+  "eventos": {
+    "trimestre_referencia": "4T26",
+    "mes_alvo": "2027-02",
+    "dia_alvo_ideal": 10,
+    "horario_coletiva": "10:00",
+    "ultima_verificacao_utc": "2026-12-16T18:30:35Z",
+    "empresas_setor": [
+      {
+        "empresa": "Santander Brasil",
+        "segmento": "Banco",
+        "status": "confirmado",
+        "data_divulgacao": "2027-02-03",
+        "horario_divulgacao": "pre_mercado",
+        "horario_divulgacao_detalhe": "Antes da abertura do mercado",
+        "data_call": "2027-02-03",
+        "horario_call": "manha",
+        "horario_call_detalhe": "Teleconferência na manhã de 03/02/2027",
+        "fonte_oficial": "https://www.santander.com.br/ri"
+      },
+      {
+        "empresa": "Itaú Unibanco",
+        "segmento": "Banco",
+        "status": "confirmado",
+        "data_divulgacao": "2027-02-03",
+        "horario_divulgacao": "after_market",
+        "horario_divulgacao_detalhe": "Após o fechamento do mercado (03/02)",
+        "data_call": "2027-02-04",
+        "horario_call": "manha",
+        "horario_call_detalhe": "Reunião com mercado na manhã de 04/02/2027",
+        "fonte_oficial": "https://www.itau.com.br/relacoes-com-investidores"
+      },
+      {
+        "empresa": "Bradesco",
+        "segmento": "Banco",
+        "status": "confirmado",
+        "data_divulgacao": "2027-02-04",
+        "horario_divulgacao": "after_market",
+        "horario_divulgacao_detalhe": "Após o fechamento do mercado (04/02)",
+        "data_call": "2027-02-05",
+        "horario_call": "manha",
+        "horario_call_detalhe": "Videoconferência de resultados na manhã de 05/02/2027",
+        "fonte_oficial": "https://www.bradescori.com.br"
+      },
+      {
+        "empresa": "Banco do Brasil",
+        "segmento": "Banco",
+        "status": "confirmado",
+        "data_divulgacao": "2027-02-17",
+        "horario_divulgacao": "after_market",
+        "horario_divulgacao_detalhe": "Após o fechamento do mercado (17/02)",
+        "data_call": "2027-02-18",
+        "horario_call": "manha",
+        "horario_call_detalhe": "Apresentação pública na manhã de 18/02/2027",
+        "fonte_oficial": "https://ri.bb.com.br"
+      },
+      {
+        "empresa": "Nu Holdings (Nubank)",
+        "segmento": "Banco Digital / Emissor",
+        "status": "pendente_divulgacao_oficial",
+        "data_divulgacao": null,
+        "horario_divulgacao": null,
+        "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+        "data_call": null,
+        "horario_call": null,
+        "horario_call_detalhe": null,
+        "fonte_oficial": "https://www.investidores.nu"
+      },
+      {
+        "empresa": "PagBank",
+        "segmento": "Meios de Pagamento",
+        "status": "pendente_divulgacao_oficial",
+        "data_divulgacao": null,
+        "horario_divulgacao": null,
+        "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+        "data_call": null,
+        "horario_call": null,
+        "horario_call_detalhe": null,
+        "fonte_oficial": "https://investors.pagbank.com"
+      },
+      {
+        "empresa": "StoneCo",
+        "segmento": "Meios de Pagamento",
+        "status": "pendente_divulgacao_oficial",
+        "data_divulgacao": null,
+        "horario_divulgacao": null,
+        "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+        "data_call": null,
+        "horario_call": null,
+        "horario_call_detalhe": null,
+        "fonte_oficial": "https://investors.stone.co"
+      }
+    ],
+    "banco_central": [
+      {
+        "tipo": "Reunião do Copom (1ª de 2027)",
+        "data": "2027-01-27",
+        "horario": "after_market",
+        "detalhe": "Decisão da taxa Selic (26 e 27/01/2027; sem reunião em fevereiro)",
+        "status": "confirmado",
+        "fonte_oficial": "https://www.bcb.gov.br/controleinflacao/calendariocopom"
+      }
+    ],
+    "outras_divulgacoes": [
+      {
+        "orgao": "IBGE",
+        "indicador": "IPCA / PMC / PIB / PNAD",
+        "data": null,
+        "horario": "09:00",
+        "detalhe": "Conferir calendário oficial de 2027 no portal do IBGE conforme publicação",
+        "status": "pendente_divulgacao_oficial",
+        "fonte_oficial": "https://www.ibge.gov.br/calendario-de-divulgacoes.html"
+      },
+      {
+        "orgao": "CMN",
+        "indicador": "Reunião Ordinária do Conselho Monetário Nacional",
+        "data": null,
+        "horario": "tarde",
+        "detalhe": "Conferir calendário oficial de reuniões ordinárias do CMN para 2027",
+        "status": "pendente_divulgacao_oficial",
+        "fonte_oficial": "https://www.bcb.gov.br/estabilidadefinanceira/cmn"
+      }
+    ]
+  },
+  "feriados_ano": 2027,
+  "resultado_analise": {
+    "trimestre_referencia": "4T26",
+    "mes_alvo": "2027-02",
+    "horario_coletiva": "10:00",
+    "data_sugerida": {
+      "data": "2027-02-17",
+      "dia_semana": "Quarta-feira",
+      "elegivel": true,
+      "pontuacao": 104,
+      "conflitos_diretos": [],
+      "alertas_atencao": [
+        "Divulgação after market: Banco do Brasil"
+      ],
+      "observacoes_internas": [
+        "Dia ideal (Quarta-feira)",
+        "[Interno] Distância do dia 10: 7 dia(s)"
+      ],
+      "resumo_publico": "Data recomendada para a coletiva (10:00)",
+      "categoria_visual": "recomendada"
+    },
+    "alternativas": [
+      {
+        "data": "2027-02-16",
+        "dia_semana": "Terça-feira",
+        "elegivel": true,
+        "pontuacao": 97,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 6 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-02",
+        "dia_semana": "Terça-feira",
+        "elegivel": true,
+        "pontuacao": 91,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 8 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      }
+    ],
+    "datas_preparacao": [
+      {
+        "data_iso": "2027-01-29",
+        "data_br": "29/01",
+        "dia_semana": "Sexta-feira",
+        "descricao": "Data final de input das bandeiras (último dia útil do mês anterior ao da coletiva)."
+      },
+      {
+        "data_iso": "2027-02-02",
+        "data_br": "02/02",
+        "dia_semana": "Terça-feira",
+        "descricao": "Data final de validação das bandeiras (2 dias úteis após o input das bandeiras)."
+      },
+      {
+        "data_iso": "2027-02-03",
+        "data_br": "03/02",
+        "dia_semana": "Quarta-feira",
+        "descricao": "Data de entrega dos materiais (press release + apresentação) (3 dias úteis após o input das bandeiras)."
+      }
+    ],
+    "calendario_avaliado": [
+      {
+        "data": "2027-02-01",
+        "dia_semana": "Segunda-feira",
+        "elegivel": true,
+        "pontuacao": 48,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 9 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-02",
+        "dia_semana": "Terça-feira",
+        "elegivel": true,
+        "pontuacao": 91,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 8 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-03",
+        "dia_semana": "Quarta-feira",
+        "elegivel": false,
+        "pontuacao": -16,
+        "conflitos_diretos": [
+          "Divulgação de balanço (pre_mercado): Santander Brasil",
+          "Call/videoconferência de resultados pela manhã: Santander Brasil"
+        ],
+        "alertas_atencao": [
+          "Divulgação after market: Itaú Unibanco"
+        ],
+        "observacoes_internas": [
+          "Dia ideal (Quarta-feira)",
+          "[Interno] Distância do dia 10: 7 dia(s)"
+        ],
+        "resumo_publico": "Divulgação / Evento: Santander Brasil (divulgação); Santander Brasil (call/reunião); Itaú Unibanco (divulgação)",
+        "categoria_visual": "divulgacao"
+      },
+      {
+        "data": "2027-02-04",
+        "dia_semana": "Quinta-feira",
+        "elegivel": false,
+        "pontuacao": 32,
+        "conflitos_diretos": [
+          "Call/videoconferência de resultados pela manhã: Itaú Unibanco"
+        ],
+        "alertas_atencao": [
+          "Divulgação after market: Bradesco"
+        ],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 6 dia(s)"
+        ],
+        "resumo_publico": "Divulgação / Evento: Itaú Unibanco (call/reunião); Bradesco (divulgação)",
+        "categoria_visual": "divulgacao"
+      },
+      {
+        "data": "2027-02-05",
+        "dia_semana": "Sexta-feira",
+        "elegivel": false,
+        "pontuacao": -60,
+        "conflitos_diretos": [
+          "Véspera de feriado / dia não útil",
+          "Call/videoconferência de resultados pela manhã: Bradesco"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 5 dia(s)"
+        ],
+        "resumo_publico": "Divulgação / Evento: Bradesco (call/reunião)",
+        "categoria_visual": "divulgacao"
+      },
+      {
+        "data": "2027-02-06",
+        "dia_semana": "Sábado",
+        "elegivel": false,
+        "pontuacao": 88,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 4 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-07",
+        "dia_semana": "Domingo",
+        "elegivel": false,
+        "pontuacao": 91,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 3 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-08",
+        "dia_semana": "Segunda-feira",
+        "elegivel": false,
+        "pontuacao": -51,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos",
+          "Feriado/Não útil (ponto_facultativo_nao_util): Carnaval (Segunda-feira)"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 2 dia(s)"
+        ],
+        "resumo_publico": "Feriado / Não útil: Carnaval (Segunda-feira)",
+        "categoria_visual": "feriado"
+      },
+      {
+        "data": "2027-02-09",
+        "dia_semana": "Terça-feira",
+        "elegivel": false,
+        "pontuacao": -8,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos",
+          "Feriado/Não útil (ponto_facultativo_nao_util): Carnaval (Terça-feira)"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 1 dia(s)"
+        ],
+        "resumo_publico": "Feriado / Não útil: Carnaval (Terça-feira)",
+        "categoria_visual": "feriado"
+      },
+      {
+        "data": "2027-02-10",
+        "dia_semana": "Quarta-feira",
+        "elegivel": false,
+        "pontuacao": 10,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos",
+          "Feriado/Não útil (ponto_facultativo_nao_util): Quarta-feira de Cinzas"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Dia ideal (Quarta-feira)",
+          "[Interno] Distância do dia 10: 0 dia(s)"
+        ],
+        "resumo_publico": "Feriado / Não útil: Quarta-feira de Cinzas",
+        "categoria_visual": "feriado"
+      },
+      {
+        "data": "2027-02-11",
+        "dia_semana": "Quinta-feira",
+        "elegivel": false,
+        "pontuacao": 52,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 1 dia(s)"
+        ],
+        "resumo_publico": "Semana do Carnaval bloqueada para eventos",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-12",
+        "dia_semana": "Sexta-feira",
+        "elegivel": false,
+        "pontuacao": 9,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 2 dia(s)"
+        ],
+        "resumo_publico": "Semana do Carnaval bloqueada para eventos",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-13",
+        "dia_semana": "Sábado",
+        "elegivel": false,
+        "pontuacao": 31,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 3 dia(s)"
+        ],
+        "resumo_publico": "Semana do Carnaval bloqueada para eventos",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-14",
+        "dia_semana": "Domingo",
+        "elegivel": false,
+        "pontuacao": 28,
+        "conflitos_diretos": [
+          "Semana do Carnaval bloqueada para eventos"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 4 dia(s)"
+        ],
+        "resumo_publico": "Semana do Carnaval bloqueada para eventos",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-15",
+        "dia_semana": "Segunda-feira",
+        "elegivel": true,
+        "pontuacao": 60,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 5 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-16",
+        "dia_semana": "Terça-feira",
+        "elegivel": true,
+        "pontuacao": 97,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 6 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-17",
+        "dia_semana": "Quarta-feira",
+        "elegivel": true,
+        "pontuacao": 104,
+        "conflitos_diretos": [],
+        "alertas_atencao": [
+          "Divulgação after market: Banco do Brasil"
+        ],
+        "observacoes_internas": [
+          "Dia ideal (Quarta-feira)",
+          "[Interno] Distância do dia 10: 7 dia(s)"
+        ],
+        "resumo_publico": "Data recomendada para a coletiva (10:00)",
+        "categoria_visual": "recomendada"
+      },
+      {
+        "data": "2027-02-18",
+        "dia_semana": "Quinta-feira",
+        "elegivel": false,
+        "pontuacao": 31,
+        "conflitos_diretos": [
+          "Call/videoconferência de resultados pela manhã: Banco do Brasil"
+        ],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 8 dia(s)"
+        ],
+        "resumo_publico": "Divulgação / Evento: Banco do Brasil (call/reunião)",
+        "categoria_visual": "divulgacao"
+      },
+      {
+        "data": "2027-02-19",
+        "dia_semana": "Sexta-feira",
+        "elegivel": true,
+        "pontuacao": 48,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 9 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-20",
+        "dia_semana": "Sábado",
+        "elegivel": false,
+        "pontuacao": 70,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 10 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-21",
+        "dia_semana": "Domingo",
+        "elegivel": false,
+        "pontuacao": 67,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 11 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-22",
+        "dia_semana": "Segunda-feira",
+        "elegivel": true,
+        "pontuacao": 39,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 12 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-23",
+        "dia_semana": "Terça-feira",
+        "elegivel": true,
+        "pontuacao": 76,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 13 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-24",
+        "dia_semana": "Quarta-feira",
+        "elegivel": true,
+        "pontuacao": 88,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Dia ideal (Quarta-feira)",
+          "[Interno] Distância do dia 10: 14 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-25",
+        "dia_semana": "Quinta-feira",
+        "elegivel": true,
+        "pontuacao": 70,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Segunda opção de dia da semana (Terça/Quinta)",
+          "[Interno] Distância do dia 10: 15 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-26",
+        "dia_semana": "Sexta-feira",
+        "elegivel": true,
+        "pontuacao": 27,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fora da preferência (Segunda/Sexta)",
+          "[Interno] Distância do dia 10: 16 dia(s)"
+        ],
+        "resumo_publico": "Dia livre para agenda",
+        "categoria_visual": "dia_livre"
+      },
+      {
+        "data": "2027-02-27",
+        "dia_semana": "Sábado",
+        "elegivel": false,
+        "pontuacao": 49,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 17 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      },
+      {
+        "data": "2027-02-28",
+        "dia_semana": "Domingo",
+        "elegivel": false,
+        "pontuacao": 46,
+        "conflitos_diretos": [],
+        "alertas_atencao": [],
+        "observacoes_internas": [
+          "Fim de semana",
+          "[Interno] Distância do dia 10: 18 dia(s)"
+        ],
+        "resumo_publico": "Indisponível",
+        "categoria_visual": "bloqueado"
+      }
+    ],
+    "fontes_pendentes_confirmacao": [
+      "Nu Holdings (Nubank)",
+      "PagBank",
+      "StoneCo",
+      "IBGE (IPCA / PMC / PIB / PNAD)",
+      "CMN (Reunião Ordinária do Conselho Monetário Nacional)"
+    ]
+  }
+}

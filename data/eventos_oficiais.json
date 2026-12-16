@@ -1,0 +1,123 @@
+{
+  "trimestre_referencia": "4T26",
+  "mes_alvo": "2027-02",
+  "dia_alvo_ideal": 10,
+  "horario_coletiva": "10:00",
+  "ultima_verificacao_utc": "2026-12-16T18:30:35Z",
+  "empresas_setor": [
+    {
+      "empresa": "Santander Brasil",
+      "segmento": "Banco",
+      "status": "confirmado",
+      "data_divulgacao": "2027-02-03",
+      "horario_divulgacao": "pre_mercado",
+      "horario_divulgacao_detalhe": "Antes da abertura do mercado",
+      "data_call": "2027-02-03",
+      "horario_call": "manha",
+      "horario_call_detalhe": "Teleconferência na manhã de 03/02/2027",
+      "fonte_oficial": "https://www.santander.com.br/ri"
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "segmento": "Banco",
+      "status": "confirmado",
+      "data_divulgacao": "2027-02-03",
+      "horario_divulgacao": "after_market",
+      "horario_divulgacao_detalhe": "Após o fechamento do mercado (03/02)",
+      "data_call": "2027-02-04",
+      "horario_call": "manha",
+      "horario_call_detalhe": "Reunião com mercado na manhã de 04/02/2027",
+      "fonte_oficial": "https://www.itau.com.br/relacoes-com-investidores"
+    },
+    {
+      "empresa": "Bradesco",
+      "segmento": "Banco",
+      "status": "confirmado",
+      "data_divulgacao": "2027-02-04",
+      "horario_divulgacao": "after_market",
+      "horario_divulgacao_detalhe": "Após o fechamento do mercado (04/02)",
+      "data_call": "2027-02-05",
+      "horario_call": "manha",
+      "horario_call_detalhe": "Videoconferência de resultados na manhã de 05/02/2027",
+      "fonte_oficial": "https://www.bradescori.com.br"
+    },
+    {
+      "empresa": "Banco do Brasil",
+      "segmento": "Banco",
+      "status": "confirmado",
+      "data_divulgacao": "2027-02-17",
+      "horario_divulgacao": "after_market",
+      "horario_divulgacao_detalhe": "Após o fechamento do mercado (17/02)",
+      "data_call": "2027-02-18",
+      "horario_call": "manha",
+      "horario_call_detalhe": "Apresentação pública na manhã de 18/02/2027",
+      "fonte_oficial": "https://ri.bb.com.br"
+    },
+    {
+      "empresa": "Nu Holdings (Nubank)",
+      "segmento": "Banco Digital / Emissor",
+      "status": "pendente_divulgacao_oficial",
+      "data_divulgacao": null,
+      "horario_divulgacao": null,
+      "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+      "data_call": null,
+      "horario_call": null,
+      "horario_call_detalhe": null,
+      "fonte_oficial": "https://www.investidores.nu"
+    },
+    {
+      "empresa": "PagBank",
+      "segmento": "Meios de Pagamento",
+      "status": "pendente_divulgacao_oficial",
+      "data_divulgacao": null,
+      "horario_divulgacao": null,
+      "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+      "data_call": null,
+      "horario_call": null,
+      "horario_call_detalhe": null,
+      "fonte_oficial": "https://investors.pagbank.com"
+    },
+    {
+      "empresa": "StoneCo",
+      "segmento": "Meios de Pagamento",
+      "status": "pendente_divulgacao_oficial",
+      "data_divulgacao": null,
+      "horario_divulgacao": null,
+      "horario_divulgacao_detalhe": "Aguardando calendário oficial de RI para 4T26",
+      "data_call": null,
+      "horario_call": null,
+      "horario_call_detalhe": null,
+      "fonte_oficial": "https://investors.stone.co"
+    }
+  ],
+  "banco_central": [
+    {
+      "tipo": "Reunião do Copom (1ª de 2027)",
+      "data": "2027-01-27",
+      "horario": "after_market",
+      "detalhe": "Decisão da taxa Selic (26 e 27/01/2027; sem reunião em fevereiro)",
+      "status": "confirmado",
+      "fonte_oficial": "https://www.bcb.gov.br/controleinflacao/calendariocopom"
+    }
+  ],
+  "outras_divulgacoes": [
+    {
+      "orgao": "IBGE",
+      "indicador": "IPCA / PMC / PIB / PNAD",
+      "data": null,
+      "horario": "09:00",
+      "detalhe": "Conferir calendário oficial de 2027 no portal do IBGE conforme publicação",
+      "status": "pendente_divulgacao_oficial",
+      "fonte_oficial": "https://www.ibge.gov.br/calendario-de-divulgacoes.html"
+    },
+    {
+      "orgao": "CMN",
+      "indicador": "Reunião Ordinária do Conselho Monetário Nacional",
+      "data": null,
+      "horario": "tarde",
+      "detalhe": "Conferir calendário oficial de reuniões ordinárias do CMN para 2027",
+      "status": "pendente_divulgacao_oficial",
+      "fonte_oficial": "https://www.bcb.gov.br/estabilidadefinanceira/cmn"
+    }
+  ]
+}

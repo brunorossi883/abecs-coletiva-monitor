@@ -1,0 +1,18 @@
+{
+  "orgaos_publicos": [
+    {"id": "bcb_copom", "nome": "Banco Central - Calendário Copom e Atas", "url": "https://www.bcb.gov.br/controleinflacao/calendariocopom"},
+    {"id": "bcb_estatisticas", "nome": "Banco Central - Calendário de Estatísticas e Relatórios", "url": "https://www.bcb.gov.br/estatisticas"},
+    {"id": "ibge_calendario", "nome": "IBGE - Calendário de Divulgações (IPCA, PMC, PIB, PNAD)", "url": "https://www.ibge.gov.br/calendario-de-divulgacoes.html"},
+    {"id": "cmn_calendario", "nome": "Ministério da Fazenda / BCB - Calendário CMN", "url": "https://www.bcb.gov.br/estabilidadefinanceira/cmn"}
+  ],
+  "empresas_setor": [
+    {"id": "itau", "nome": "Itaú Unibanco", "segmento": "Banco", "url_ri": "https://www.itau.com.br/relacoes-com-investidores"},
+    {"id": "bradesco", "nome": "Bradesco", "segmento": "Banco", "url_ri": "https://www.bradescori.com.br"},
+    {"id": "bb", "nome": "Banco do Brasil", "segmento": "Banco", "url_ri": "https://ri.bb.com.br"},
+    {"id": "santander", "nome": "Santander Brasil", "segmento": "Banco", "url_ri": "https://www.santander.com.br/ri"},
+    {"id": "nubank", "nome": "Nu Holdings (Nubank)", "segmento": "Banco Digital / Emissor", "url_ri": "https://www.investidores.nu"},
+    {"id": "inter", "nome": "Inter & Co", "segmento": "Banco Digital", "url_ri": "https://ri.bancointer.com.br"},
+    {"id": "pagbank", "nome": "PagSeguro Digital (PagBank)", "segmento": "Meios de Pagamento", "url_ri": "https://investors.pagbank.com"},
+    {"id": "stone", "nome": "StoneCo", "segmento": "Meios de Pagamento", "url_ri": "https://investors.stone.co"}
+  ]
+}
