@@ -38,7 +38,7 @@ def montar_mensagem_resumo(
 
 def enviar_email(assunto: str, corpo: str) -> None:
     host = os.getenv("SMTP_HOST")
-    port = int(os.getenv("SMTP_PORT", "587"))
+    port = int(os.getenv("SMTP_PORT") or "587")
     user = os.getenv("SMTP_USER")
     password = os.getenv("SMTP_PASSWORD")
     destinatario = os.getenv("ALERTA_EMAIL_PARA")
